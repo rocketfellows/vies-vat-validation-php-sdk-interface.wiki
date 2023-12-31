@@ -14,10 +14,21 @@ Currently, the following packages are implemented for this interface, providing 
 * https://github.com/rocketfellows/vies-vat-validation-php-sdk-rest - for the VIES service for checking the validity of the VAT number via the REST web services;
 * https://github.com/rocketfellows/vies-vat-validation-php-sdk-soap - for the VIES service for checking the validity of the VAT number via the SOAP protocol.
 
+<br>
+
+# Installation.
+
+```
+composer require rocketfellows/vies-vat-validation-php-sdk-interface
+```
+
+<br>
+
 # Releases.
 
 List of available releases You can find here: https://github.com/rocketfellows/vies-vat-validation-php-sdk-interface/releases.
 
+<br>
 
 # Interface compatibility with current implementations.
 
